@@ -20,9 +20,8 @@
     "start": "next start",
     "lint": "oxlint --fix app lib && oxfmt --write app lib package.json next.config.mjs postcss.config.cjs tailwind.config.ts tsconfig.json global.d.ts integration.json vercel.json",
     "lint:check": "oxlint app lib && oxfmt --check app lib package.json next.config.mjs postcss.config.cjs tailwind.config.ts tsconfig.json global.d.ts integration.json vercel.json",
-    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --vitest-plugin --fix --fix-suggestions --fix-dangerously app lib",
+    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --fix --fix-suggestions --fix-dangerously app lib",
     "format": "oxfmt --write .",
-    "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -45,8 +44,7 @@
     "oxlint": "^1.95.0",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5",
-    "typescript": "next",
-    "vitest": "^5.1.2"
+    "typescript": "next"
   },
   "packageManager": "pnpm@12.24.0"
 }
