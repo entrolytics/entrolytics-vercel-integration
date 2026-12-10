@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@entrolytics/shared':
-        specifier: ^3.2.2
-        version: 3.2.2
+        specifier: ^3.2.4
+        version: 3.2.4
       '@upstash/redis':
         specifier: ^1.41.1
         version: 1.41.1
@@ -250,8 +250,8 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@entrolytics/shared@3.2.2':
-    resolution: {integrity: sha512-+V0EgIAuIaMLnjU6LHuu7fJuGX0M/Q/BaGhfF72BRQBnpon7+/1bXVFMhscqgX9WXre9Vh9dbvEBG84A98VLJA==}
+  '@entrolytics/shared@3.2.4':
+    resolution: {integrity: sha512-7+Arx59Mvl1g1eVr/cUGFLX5z93EXE2pN0NogDjuAGOEDGGx4D30O7QvhZYFRbY5jCZy9R+D6SM4pDO7OEgogQ==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -1242,7 +1242,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@entrolytics/shared@3.2.2': {}
+  '@entrolytics/shared@3.2.4': {}
 
   '@img/colour@1.1.0':
     optional: true
